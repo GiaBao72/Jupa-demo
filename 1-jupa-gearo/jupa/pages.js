@@ -5,7 +5,7 @@ const all=(s,t)=>$$(s).forEach(e=>e.textContent=t);
 if(page==='cua-hang'){
  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
  const cat=q.get('cat')||'',key=norm(q.get('q')||'');
- let n=0;$$('.wrapper-shop .card-product').forEach(c=>{const p=P(c.dataset.id),hide=(cat&&p.cat!==cat)||!norm(p.name).includes(key);c.classList.toggle('j-hide',!!hide);if(!hide&&c.closest('#gridLayout'))n++});
+ let n=0;$$('.wrapper-shop .card-product').forEach(c=>{const p=P(c.dataset.id),hide=(JUPA.liked&&!JUPA.likes().includes(p.id))||(cat&&p.cat!==cat)||!norm(p.name).includes(key);c.classList.toggle('j-hide',!!hide);if(!hide&&c.closest('#gridLayout'))n++});
  const count=()=>all('#product-count-grid,#product-count-list',n+' sản phẩm');count();setTimeout(count,500);
  document.addEventListener('click',e=>{const t=e.target.closest('[data-sort-value]');if(!t)return;const v=t.dataset.sortValue;
   setTimeout(()=>{$$('.wrapper-shop').forEach(box=>{const l=$$(':scope>.card-product',box);l.sort((a,b)=>{const x=P(a.dataset.id),y=P(b.dataset.id);
@@ -40,7 +40,7 @@ if(page==='san-pham'){
  all('.tf-product-info-name .name',p.name);all('.tf-breadcrumb-list span:last-child,.tf-breadcrumb .text-caption-1:last-child',p.name);
  $$('a[data-add],.btn-add-to-cart,.btn-style-3',info).forEach(a=>a.dataset.add=p.id);
  const inp=$('input.quantity-product',info);
- const up=()=>{const n=clamp(inp.value),u=unit(p,n);$$('.price-on-sale',info).forEach(e=>e.textContent=vnd(u));all('.compare-at-price',u<p.price?vnd(p.price):'');$$('.badges-on-sale').forEach(e=>{e.textContent=u<p.price?'Giá sỉ':'';e.style.display=u<p.price?'':'none'});
+ const up=()=>{const n=clamp(inp.value),u=unit(p,n);$$('.price-on-sale',info).forEach(e=>e.textContent=vnd(u));all('.compare-at-price',u<p.price?vnd(p.price):p.old?vnd(p.old):'');$$('.badges-on-sale').forEach(e=>{e.textContent=u<p.price?'Giá sỉ':'';e.style.display=u<p.price?'':'none'});
   $$('.tf-qty-price,.total-price',info).forEach(e=>e.textContent=vnd(u*n))};
  if(inp){inp.addEventListener('input',up);inp.addEventListener('change',up);info.addEventListener('click',e=>{if(e.target.closest('.btn-quantity')){e.preventDefault();e.stopPropagation();inp.value=clamp(clamp(inp.value)+(e.target.closest('.btn-increase')?1:-1));up()}},true);up();
   const tiers=document.createElement('p');tiers.className='text-caption-1';tiers.textContent='Giá sỉ: '+p.tiers.map(([m,v])=>'từ '+m+' '+p.unit+' còn '+vnd(v)).join(' · ');$('.tf-product-info-price',info).after(tiers)}
@@ -61,13 +61,13 @@ if(page==='gio-hang'||page==='thanh-toan'){
  if(!cart){const btn=$$('.tf-page-checkout button,.tf-page-checkout a.tf-btn').filter(b=>b.textContent.includes('Đặt hàng')).pop();
   if(btn)btn.addEventListener('click',e=>{e.preventDefault();if(!rows().length)return toast('Giỏ hàng đang trống.');
    const need=$$('.info-box input').filter(i=>/\*$/.test(i.placeholder)&&!i.value.trim());if(need.length){need[0].focus();return toast('Vui lòng điền: '+need[0].placeholder.replace('*',''))}
-   toast('Chức năng gửi đơn chưa được kết nối, đơn chưa được gửi đi.')})}
+   {const n=rows().length,s=rows().reduce((a,r)=>a+r.sum,0);JUPA.done('Đặt hàng xong','Đơn '+n+' mặt hàng, tổng '+vnd(s)+'. Đây là trang xem thử nên đơn chưa được gửi tới cửa hàng.');set({});}})}
 }
 if(page==='mua-si'){
  const f=$('#j-lead');if(f)f.addEventListener('submit',e=>{e.preventDefault();e.stopImmediatePropagation();
   const name=$('#lead-name'),phone=$('#lead-phone');
   if(!name.value.trim()){name.focus();return toast('Vui lòng điền họ tên.')}
   if(phone.value.replace(/\D/g,'').length<9){phone.focus();return toast('Vui lòng điền số điện thoại.')}
-  toast('Chức năng gửi chưa được kết nối, thông tin chưa được gửi đi.')},true);
+  JUPA.done('Đã nhận thông tin','Ở bản chính thức, cửa hàng sẽ nhận được thông tin này để gọi lại. Đây là trang xem thử nên chưa gửi đi.');f.reset()},true);
 }
 });

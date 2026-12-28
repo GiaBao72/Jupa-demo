@@ -29,14 +29,15 @@ function quick(id){const m=$('#quickView'),p=P(id);if(!m||!p)return;
  const set1=(s,t)=>{const e=$(s,m);if(e)e.textContent=t};
  set1('.tf-product-info-name h3, .tf-product-info-name .title, .tf-product-info-heading h3, h3',p.name);
  $$('.price-on-sale, .tf-product-info-price .price',m).forEach(e=>e.textContent=vnd(p.price));
- $$('.compare-at-price',m).forEach(e=>e.textContent='');
+ $$('.compare-at-price',m).forEach(e=>e.textContent=p.old?vnd(p.old):'');
  $$('.tf-product-info-buy-button a, .btn-add-to-cart',m).forEach(b=>b.dataset.add=p.id)}
-window.JUPA={$,$$,vnd,P,unit,clamp,get,set,toast};
+const LK='jupa_like_'+KEY;let ml=[];const likes=()=>{try{return JSON.parse(localStorage.getItem(LK))||[]}catch(e){return ml}};const like=i=>{let l=likes();const on=!l.includes(i);l=on?[...l,i]:l.filter(x=>x!==i);ml=l;try{localStorage.setItem(LK,JSON.stringify(l))}catch(e){}return on};
+window.JUPA={likes,like,liked:/[?&]like=1/.test(location.search),$,$$,vnd,P,unit,clamp,get,set,toast};
 document.addEventListener('click',e=>{
  const t=e.target.closest('[data-add],[data-quick],[data-step],[data-del],[data-soon]');if(!t)return;const d=t.dataset;
  if(d.quick){quick(d.quick);return}
  if(d.add){const c=get();const qi=t.closest('#quickView')&&$('#quickView input.quantity-product');c[d.add]=Math.min(99999,(c[d.add]||0)+(qi?clamp(qi.value):1));set(c);return}
- if(t.hasAttribute('data-soon')){e.preventDefault();toast('Mục này đang được cập nhật.');return}
+ if(t.hasAttribute('data-soon')){e.preventDefault();toast((d.soon||'Phần này')+' sẽ có ở bản chính thức.');return}
  e.preventDefault();e.stopPropagation();const c=get();
  if(d.del)delete c[d.del];else c[d.id]=clamp((c[d.id]||1)+ +d.step);set(c)},true);
 document.addEventListener('change',e=>{const id=e.target.dataset&&e.target.dataset.q;if(id){const c=get();c[id]=clamp(e.target.value);set(c)}},true);

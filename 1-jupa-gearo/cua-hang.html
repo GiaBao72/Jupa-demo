@@ -1,22 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="vi" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <meta charset="utf-8"/>
 <title>Sản phẩm - JUPA</title>
-
 <meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport"/>
-
 <link href="fonts/fonts.css" rel="stylesheet"/>
-
 <link href="fonts/font-icons.css" rel="stylesheet"/>
 <link href="css/bootstrap.min.css" rel="stylesheet"/>
 <link href="css/swiper-bundle.min.css" rel="stylesheet"/>
 <link href="css/animate.css" rel="stylesheet"/>
 <link href="css/styles.css" rel="stylesheet" type="text/css"/>
-
 <link href="images/logo/favicon.png" rel="shortcut icon"/>
 <link href="images/logo/favicon.png" rel="apple-touch-icon-precomposed"/>
-<meta content="noindex" name="robots"/><link href="jupa/same.css" rel="stylesheet"/></head>
+<meta content="noindex" name="robots"/><link href="jupa/same.css?v=2" rel="stylesheet"/><link href="jupa/demo.css?v=2" rel="stylesheet"/></head>
 <body class="preload-wrapper" data-page="cua-hang">
 <button id="scroll-top">
 <svg fill="none" height="25" viewbox="0 0 24 25" width="24" xmlns="http://www.w3.org/2000/svg">
@@ -30,16 +27,12 @@
 </defs>
 </svg>
 </button>
-
 <div class="preload preload-container">
 <div class="preload-logo">
 <div class="spinner"></div>
 </div>
 </div>
-
-
 <div id="wrapper">
-
 <div class="tf-topbar">
 <div class="container-full">
 <div class="row">
@@ -53,7 +46,6 @@
 </div>
 <div class="tf-currencies">
 <select class="image-select center style-default color-white type-currencies">
-
 <option data-thumbnail="images/country/vn.svg" selected="">VND</option>
 </select>
 </div>
@@ -79,15 +71,14 @@
 </div>
 <div class="col-xl-4">
 <div class="topbar-right justify-content-end d-none d-xl-flex">
-<a class="text_white text-caption-1 link" data-soon="" href="#">Giới thiệu</a>
-<a class="text_white text-caption-1 link" data-soon="" href="#">Liên hệ</a>
-<a class="text_white text-caption-1 link" data-soon="" href="#">Địa chỉ</a>
+<a class="text_white text-caption-1 link" href="mua-si.html">Giới thiệu</a>
+<a class="text_white text-caption-1 link" href="mua-si.html">Liên hệ</a>
+<a class="text_white text-caption-1 link" href="mua-si.html">Địa chỉ</a>
 </div>
 </div>
 </div>
 </div>
-</div> 
-
+</div>
 <header class="header-default" id="header">
 <div class="main-header">
 <div class="container-full">
@@ -193,7 +184,7 @@
 </div>
 <div class="col-xl-2 col-md-4 col-8 text-center">
 <a class="logo-header" href="index.html">
-<img alt="logo" class="logo" src="images/logo/logo.svg"/>
+<span class="j-word">JUPA.</span>
 </a>
 </div>
 <div class="col-xl-5 col-md-4 col-2">
@@ -204,12 +195,12 @@
 </a>
 </li>
 <li class="nav-account">
-<a class="nav-icon-item" data-soon="" href="#">
+<a class="nav-icon-item" data-soon="Tài khoản khách hàng" href="#">
 <span class="icon icon-user"></span>
 </a>
 </li>
 <li class="nav-wishlist">
-<a class="nav-icon-item" data-soon="" href="#">
+<a class="nav-icon-item" data-likes="" href="cua-hang.html?like=1">
 <span class="icon icon-heart"></span>
 </a>
 </li>
@@ -223,7 +214,6 @@
 </div>
 </div>
 </header>
-
 <div class="page-title relative">
 <div class="paralaximg" data-image-src="https://images.pexels.com/photos/7658310/pexels-photo-7658310.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920&amp;h=400&amp;fit=crop" data-parallax="scroll">
 </div>
@@ -241,7 +231,6 @@
 </div>
 </div>
 </div>
-
 <section class="flat-spacing">
 <div class="container">
 <div class="tf-shop-control">
@@ -335,16 +324,6 @@
 <button class="remove-all-filters text-btn-uppercase" id="remove-all" style="display: none;">BỎ LỌC <i class="icon icon-close"></i></button>
 </div>
 <div class="tf-list-layout wrapper-shop" id="listLayout">
-
-
-
-
-
-
-
-
-
-
 <div class="card-product style-list" data-availability="Out of stock" data-brand="adidas" data-cat="giay" data-id="giay-a4">
 <div class="card-product-wrapper">
 <a class="image-wrap" href="san-pham.html?id=giay-a4">
@@ -354,7 +333,7 @@
 </div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=giay-a4">Giấy in A4 70gsm (ream 500 tờ)</a>
-<div class="price text-button"><span class="old-price">91.000đ</span>68.000đ</div>
+<div class="price text-button">68.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <ul class="list-color-product">
@@ -376,7 +355,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="giay-a4" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="giay-a4" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -397,10 +376,10 @@
 <img alt="Bút bi 0.5mm (hộp 20 cây)" class="lazyload img-product" data-src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1746645524502-6dd8e319c4bc?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1746645524502-6dd8e319c4bc?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div></div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=but-bi">Bút bi 0.5mm (hộp 20 cây)</a>
-<div class="price text-button">62.000đ</div>
+<div class="price text-button"><span class="text-caption-1 old-price">78.000đ</span>62.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <ul class="list-color-product">
@@ -422,7 +401,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="but-bi" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-bi" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -443,10 +422,10 @@
 <img alt="Bút gel mực nhanh khô (hộp 12 cây)" class="lazyload img-product" data-src="https://images.unsplash.com/photo-1601311911926-dbdae16e54c9?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1601311911926-dbdae16e54c9?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1782829581845-94a6f74e4e3e?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1782829581845-94a6f74e4e3e?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-20%</span></div></div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=but-gel">Bút gel mực nhanh khô (hộp 12 cây)</a>
-<div class="price text-button">84.000đ</div>
+<div class="price text-button"><span class="text-caption-1 old-price">105.000đ</span>84.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <div class="wrap">
@@ -477,7 +456,7 @@
 </div>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="but-gel" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-gel" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -523,7 +502,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="highlight" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="highlight" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -544,10 +523,10 @@
 <img alt="Sổ lò xo A5 120 trang" class="lazyload img-product" data-src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1612367980327-7454a7276aa7?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1612367980327-7454a7276aa7?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div></div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=so-lo-xo">Sổ lò xo A5 120 trang</a>
-<div class="price text-button"><span class="old-price">29.000đ</span>22.000đ</div>
+<div class="price text-button"><span class="text-caption-1 old-price">28.000đ</span>22.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <ul class="list-color-product">
@@ -569,7 +548,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="so-lo-xo" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="so-lo-xo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -615,7 +594,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="so-bia-da" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="so-bia-da" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -636,10 +615,10 @@
 <img alt="Bìa còng A4 gáy 7cm" class="lazyload img-product" data-src="https://images.pexels.com/photos/34293528/pexels-photo-34293528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/34293528/pexels-photo-34293528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1661732017117-ea3165272584?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1661732017117-ea3165272584?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div></div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=bia-cong">Bìa còng A4 gáy 7cm</a>
-<div class="price text-button">38.000đ</div>
+<div class="price text-button"><span class="text-caption-1 old-price">48.000đ</span>38.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <div class="wrap">
@@ -670,7 +649,7 @@
 </div>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="bia-cong" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bia-cong" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -716,7 +695,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="kep-giay" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="kep-giay" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -740,7 +719,7 @@
 </div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=bam-kim">Bấm kim số 10</a>
-<div class="price text-button"><span class="old-price">39.000đ</span>29.000đ</div>
+<div class="price text-button">29.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <ul class="list-color-product">
@@ -762,7 +741,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="bam-kim" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bam-kim" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -783,10 +762,10 @@
 <img alt="Kéo văn phòng 18cm" class="lazyload img-product" data-src="https://images.pexels.com/photos/5412228/pexels-photo-5412228.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/5412228/pexels-photo-5412228.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1668853060178-2d53667b7345?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1668853060178-2d53667b7345?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-25%</span></div></div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=keo">Kéo văn phòng 18cm</a>
-<div class="price text-button">18.000đ</div>
+<div class="price text-button"><span class="text-caption-1 old-price">24.000đ</span>18.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <ul class="list-color-product">
@@ -808,7 +787,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="keo" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="keo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -829,10 +808,10 @@
 <img alt="Băng keo trong 48mm (cuộn lớn)" class="lazyload img-product" data-src="https://images.pexels.com/photos/4498136/pexels-photo-4498136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/4498136/pexels-photo-4498136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1657186593862-10501cfa0389?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1657186593862-10501cfa0389?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-22%</span></div></div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=bang-keo">Băng keo trong 48mm (cuộn lớn)</a>
-<div class="price text-button">14.000đ</div>
+<div class="price text-button"><span class="text-caption-1 old-price">18.000đ</span>14.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <div class="wrap">
@@ -863,7 +842,7 @@
 </div>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="bang-keo" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bang-keo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -909,7 +888,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="may-tinh" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="may-tinh" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -933,7 +912,7 @@
 </div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=thuoc">Thước nhựa dẻo 30cm</a>
-<div class="price text-button"><span class="old-price">8.000đ</span>6.000đ</div>
+<div class="price text-button">6.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <ul class="list-color-product">
@@ -955,7 +934,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="thuoc" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="thuoc" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -976,10 +955,10 @@
 <img alt="Bút sáp màu (hộp nhiều màu)" class="lazyload img-product" data-src="https://images.pexels.com/photos/4480173/pexels-photo-4480173.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=800&amp;fit=crop" src="https://images.pexels.com/photos/4480173/pexels-photo-4480173.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=800&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1787580116825-2e83592457ad?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1787580116825-2e83592457ad?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-20%</span></div></div>
 <div class="card-product-info">
 <a class="text-title title link" href="san-pham.html?id=but-mau">Bút sáp màu (hộp nhiều màu)</a>
-<div class="price text-button">32.000đ</div>
+<div class="price text-button"><span class="text-caption-1 old-price">40.000đ</span>32.000đ</div>
 <p class="description text_secondary text-body-default">Mua nhiều giá tự giảm theo số lượng.</p>
 <div class="variant-wrap-list">
 <ul class="list-color-product">
@@ -1001,7 +980,7 @@
 </ul>
 <div class="list-product-btn">
 <a class="btn-main-product" data-add="but-mau" data-bs-toggle="modal" href="#shoppingCart">Thêm vào giỏ</a>
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-mau" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1017,40 +996,14 @@
 </div>
 </div>
 </div><ul class="wg-pagination">
-<li><a class="pagination-item text-button" data-soon="" href="#">1</a></li>
+<li><a class="pagination-item text-button" href="#">1</a></li>
 <li class="active">
 <div class="pagination-item text-button">2</div>
 </li>
-<li><a class="pagination-item text-button" data-soon="" href="#">3</a></li>
-<li><a class="pagination-item text-button" data-soon="" href="#"><i class="icon-right"></i></a></li>
+<li><a class="pagination-item text-button" href="#">3</a></li>
+<li><a class="pagination-item text-button" href="#"><i class="icon-right"></i></a></li>
 </ul></div>
 <div class="tf-grid-layout wrapper-shop tf-col-4" id="gridLayout">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <div class="card-product style-1 grid" data-availability="Out of stock" data-brand="adidas" data-cat="giay" data-id="giay-a4">
 <div class="card-product-wrapper">
 <a class="image-wrap" href="san-pham.html?id=giay-a4">
@@ -1058,7 +1011,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1602629978851-125a3b62f3d8?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1602629978851-125a3b62f3d8?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="giay-a4" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1077,7 +1030,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=giay-a4">Giấy in A4 70gsm (ream 500 tờ)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">91.000đ</span>68.000đ</div>
+<div class="price text-body-default">68.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -1097,10 +1050,9 @@
 <img alt="Bút bi 0.5mm (hộp 20 cây)" class="lazyload img-product" data-src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1746645524502-6dd8e319c4bc?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1746645524502-6dd8e319c4bc?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-bi" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1119,7 +1071,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=but-bi">Bút bi 0.5mm (hộp 20 cây)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">83.000đ</span>62.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">78.000đ</span>62.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -1139,10 +1091,9 @@
 <img alt="Bút gel mực nhanh khô (hộp 12 cây)" class="lazyload img-product" data-src="https://images.unsplash.com/photo-1601311911926-dbdae16e54c9?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1601311911926-dbdae16e54c9?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1782829581845-94a6f74e4e3e?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1782829581845-94a6f74e4e3e?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-20%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-gel" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1161,7 +1112,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=but-gel">Bút gel mực nhanh khô (hộp 12 cây)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">112.000đ</span>84.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">105.000đ</span>84.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Cam nhạt</span>
@@ -1182,7 +1133,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1771868421764-a3de7fd9c4c1?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1771868421764-a3de7fd9c4c1?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="highlight" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1201,7 +1152,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=highlight">Bút dạ quang (bộ nhiều màu)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">36.000đ</span>27.000đ</div>
+<div class="price text-body-default">27.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Nâu nhạt</span>
@@ -1226,10 +1177,9 @@
 <img alt="Sổ lò xo A5 120 trang" class="lazyload img-product" data-src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1612367980327-7454a7276aa7?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1612367980327-7454a7276aa7?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="so-lo-xo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1248,7 +1198,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=so-lo-xo">Sổ lò xo A5 120 trang</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">29.000đ</span>22.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">28.000đ</span>22.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Cam nhạt</span>
@@ -1269,7 +1219,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1720534195942-d55d1760df95?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1720534195942-d55d1760df95?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="so-bia-da" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1288,7 +1238,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=so-bia-da">Sổ bìa da B5 cao cấp</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">127.000đ</span>95.000đ</div>
+<div class="price text-body-default">95.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -1308,10 +1258,9 @@
 <img alt="Bìa còng A4 gáy 7cm" class="lazyload img-product" data-src="https://images.pexels.com/photos/34293528/pexels-photo-34293528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/34293528/pexels-photo-34293528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1661732017117-ea3165272584?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1661732017117-ea3165272584?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bia-cong" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1330,7 +1279,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=bia-cong">Bìa còng A4 gáy 7cm</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">51.000đ</span>38.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">48.000đ</span>38.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -1351,7 +1300,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1558864631-b07cf8f2af68?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1558864631-b07cf8f2af68?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="kep-giay" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1370,7 +1319,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=kep-giay">Kẹp giấy nhiều màu (hộp 100)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">12.000đ</span>9.000đ</div>
+<div class="price text-body-default">9.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Nâu nhạt</span>
@@ -1396,7 +1345,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1603234408844-15d80c40d580?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1603234408844-15d80c40d580?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bam-kim" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1415,7 +1364,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=bam-kim">Bấm kim số 10</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">39.000đ</span>29.000đ</div>
+<div class="price text-body-default">29.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -1435,10 +1384,9 @@
 <img alt="Kéo văn phòng 18cm" class="lazyload img-product" data-src="https://images.pexels.com/photos/5412228/pexels-photo-5412228.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/5412228/pexels-photo-5412228.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1668853060178-2d53667b7345?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1668853060178-2d53667b7345?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-25%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="keo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1477,10 +1425,9 @@
 <img alt="Băng keo trong 48mm (cuộn lớn)" class="lazyload img-product" data-src="https://images.pexels.com/photos/4498136/pexels-photo-4498136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/4498136/pexels-photo-4498136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1657186593862-10501cfa0389?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1657186593862-10501cfa0389?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-22%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bang-keo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1499,7 +1446,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=bang-keo">Băng keo trong 48mm (cuộn lớn)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">19.000đ</span>14.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">18.000đ</span>14.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Cam nhạt</span>
@@ -1520,7 +1467,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1768839721891-6d9d04f9badd?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1768839721891-6d9d04f9badd?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="may-tinh" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1539,7 +1486,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=may-tinh">Máy tính để bàn 12 số</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">193.000đ</span>145.000đ</div>
+<div class="price text-body-default">145.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Nâu nhạt</span>
@@ -1565,7 +1512,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1529651795107-e5a141e34843?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1529651795107-e5a141e34843?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="thuoc" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1584,7 +1531,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=thuoc">Thước nhựa dẻo 30cm</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">8.000đ</span>6.000đ</div>
+<div class="price text-body-default">6.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -1604,10 +1551,9 @@
 <img alt="Bút sáp màu (hộp nhiều màu)" class="lazyload img-product" data-src="https://images.pexels.com/photos/4480173/pexels-photo-4480173.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=800&amp;fit=crop" src="https://images.pexels.com/photos/4480173/pexels-photo-4480173.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=800&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1787580116825-2e83592457ad?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1787580116825-2e83592457ad?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-20%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-mau" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -1626,7 +1572,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=but-mau">Bút sáp màu (hộp nhiều màu)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">43.000đ</span>32.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">40.000đ</span>32.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -1641,18 +1587,16 @@
 </ul>
 </div>
 </div><ul class="wg-pagination justify-content-center">
-<li><a class="pagination-item text-button" data-soon="" href="#">1</a></li>
+<li><a class="pagination-item text-button" href="#">1</a></li>
 <li class="active">
 <div class="pagination-item text-button">2</div>
 </li>
-<li><a class="pagination-item text-button" data-soon="" href="#">3</a></li>
-<li><a class="pagination-item text-button" data-soon="" href="#"><i class="icon-right"></i></a></li>
+<li><a class="pagination-item text-button" href="#">3</a></li>
+<li><a class="pagination-item text-button" href="#"><i class="icon-right"></i></a></li>
 </ul></div>
 </div>
 </div>
 </section>
-
-
 <footer class="footer" id="footer">
 <div class="container">
 <div class="row">
@@ -1666,16 +1610,16 @@
 <div class="tf-collapse-content">
 <ul class="footer-menu-list">
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Giới thiệu</a>
+<a class="link footer-menu_item" href="mua-si.html">Giới thiệu</a>
 </li>
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Về JUPA</a>
+<a class="link footer-menu_item" href="mua-si.html">Về JUPA</a>
 </li>
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Bảng giá sỉ</a>
+<a class="link footer-menu_item" href="mua-si.html#chinh-sach">Bảng giá sỉ</a>
 </li>
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Liên hệ</a>
+<a class="link footer-menu_item" href="mua-si.html">Liên hệ</a>
 </li>
 </ul>
 </div>
@@ -1685,16 +1629,16 @@
 <div class="tf-collapse-content">
 <ul class="footer-menu-list">
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Giao hàng</a>
+<a class="link footer-menu_item" href="mua-si.html#chinh-sach">Giao hàng</a>
 </li>
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Đổi trả</a>
+<a class="link footer-menu_item" href="mua-si.html#chinh-sach">Đổi trả</a>
 </li>
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Chính sách bảo mật</a>
+<a class="link footer-menu_item" href="mua-si.html#chinh-sach">Chính sách bảo mật</a>
 </li>
 <li class="text-body-default">
-<a class="link footer-menu_item" data-soon="" href="#">Điều khoản mua hàng</a>
+<a class="link footer-menu_item" href="mua-si.html#chinh-sach">Điều khoản mua hàng</a>
 </li>
 </ul>
 </div>
@@ -1702,7 +1646,7 @@
 </div>
 <div class="footer-phone-number">
 <h4 class="text_white number">0900 000 000</h4>
-<h4 class="text_white mail">Email đang cập nhật</h4>
+<h4 class="text_white mail">lienhe@example.com</h4>
 </div>
 </div>
 </div>
@@ -1721,10 +1665,10 @@
 <div class="subscribe-msg" id="subscribe-msg"></div>
 </form>
 <ul class="tf-social-icon type-2">
-<li><a class="social-facebook" data-soon="" href="#"><i class="icon icon-facebook"></i></a></li>
-<li><a class="social-twiter" data-soon="" href="#"><i class="icon icon-x"></i></a></li>
-<li><a class="social-instagram" data-soon="" href="#"><i class="icon icon-instagram"></i></a></li>
-<li><a class="social-amazon" data-soon="" href="#"><i class="icon icon-telegram"></i></a> </li>
+<li><a class="social-facebook" data-soon="Trang mạng xã hội" href="#"><i class="icon icon-facebook"></i></a></li>
+<li><a class="social-twiter" data-soon="Trang mạng xã hội" href="#"><i class="icon icon-x"></i></a></li>
+<li><a class="social-instagram" data-soon="Trang mạng xã hội" href="#"><i class="icon icon-instagram"></i></a></li>
+<li><a class="social-amazon" data-soon="Trang mạng xã hội" href="#"><i class="icon icon-telegram"></i></a> </li>
 </ul>
 </div>
 </div>
@@ -1743,7 +1687,6 @@
 <div class="center">
 <div class="tf-currencies">
 <select class="image-select center style-default style-box type-currencies">
-
 <option data-thumbnail="images/country/vn.svg" selected="">VND</option>
 </select>
 </div>
@@ -1751,23 +1694,19 @@
 <div class="tf-payment">
 <ul>
 <li>
-<img alt="" src="images/payment/payment-1.png"/>
+<span class="j-pay">COD</span>
 </li>
 <li>
-<img alt="" src="images/payment/payment-2.png"/>
+<span class="j-pay">ATM</span>
 </li>
 <li>
-<img alt="" src="images/payment/payment-3.png"/>
+<span class="j-pay">QR</span>
 </li>
 <li>
-<img alt="" src="images/payment/payment-4.png"/>
+<span class="j-pay">Ví</span>
 </li>
-<li>
-<img alt="" src="images/payment/payment-5.png"/>
-</li>
-<li>
-<img alt="Đồ học sinh" src="https://images.pexels.com/photos/4480173/pexels-photo-4480173.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=380&amp;h=380&amp;fit=crop"/>
-</li>
+
+
 </ul>
 </div>
 </div>
@@ -1776,8 +1715,6 @@
 </div>
 </div>
 </footer>
-
-
 <div class="tf-toolbar-bottom">
 <div class="toolbar-item">
 <a href="cua-hang.html">
@@ -1804,7 +1741,7 @@
 </a>
 </div>
 <div class="toolbar-item">
-<a data-soon="" href="#">
+<a data-likes="" href="cua-hang.html?like=1">
 <div class="toolbar-icon">
 <span class="icon icon-heart"></span>
 </div>
@@ -1820,10 +1757,7 @@
 </a>
 </div>
 </div>
-
 </div>
-
-
 <div class="offcanvas offcanvas-start canvas-mb" id="mobileMenu">
 <span aria-label="Close" class="icon-close icon-close-popup" data-bs-dismiss="offcanvas"></span>
 <div class="mb-canvas-content">
@@ -1836,28 +1770,28 @@
 </li><li class="nav-mb-item"><a class="mb-menu-link" href="mua-si.html">Mua sỉ</a></li><li class="nav-mb-item"><a class="mb-menu-link" href="gio-hang.html">Giỏ hàng</a></li></ul>
 <div class="mb-other-content">
 <div class="group-icon">
-<a class="site-nav-icon" data-soon="" href="#">
+<a class="site-nav-icon" data-likes="" href="cua-hang.html?like=1">
 <svg class="icon" fill="none" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
 <path d="M20.8401 4.60987C20.3294 4.09888 19.7229 3.69352 19.0555 3.41696C18.388 3.14039 17.6726 2.99805 16.9501 2.99805C16.2276 2.99805 15.5122 3.14039 14.8448 3.41696C14.1773 3.69352 13.5709 4.09888 13.0601 4.60987L12.0001 5.66987L10.9401 4.60987C9.90843 3.57818 8.50915 2.99858 7.05012 2.99858C5.59109 2.99858 4.19181 3.57818 3.16012 4.60987C2.12843 5.64156 1.54883 7.04084 1.54883 8.49987C1.54883 9.95891 2.12843 11.3582 3.16012 12.3899L4.22012 13.4499L12.0001 21.2299L19.7801 13.4499L20.8401 12.3899C21.3511 11.8791 21.7565 11.2727 22.033 10.6052C22.3096 9.93777 22.4519 9.22236 22.4519 8.49987C22.4519 7.77738 22.3096 7.06198 22.033 6.39452C21.7565 5.72706 21.3511 5.12063 20.8401 4.60987V4.60987Z" stroke="#181818" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 </svg> Yêu thích </a>
-<a class="site-nav-icon" data-soon="" href="#">
+<a class="site-nav-icon" data-bs-toggle="modal" href="#search">
 <svg class="icon" fill="none" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
 <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="#181818" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 <path d="M21.35 21.0004L17 16.6504" stroke="#181818" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 </svg> Tìm kiếm </a>
-<a class="site-nav-icon" data-soon="" href="#">
+<a class="site-nav-icon" data-soon="Tài khoản khách hàng" href="#">
 <svg class="icon" fill="none" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
 <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="#181818" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 <path d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z" stroke="#181818" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 </svg> Đăng nhập </a>
 </div>
 <div class="mb-notice">
-<a class="text-need" data-soon="" href="#">Cần hỗ trợ?</a>
+<a class="text-need" href="mua-si.html">Cần hỗ trợ?</a>
 </div>
 <ul class="mb-info">
-<li>Địa chỉ: <br/> đang cập nhật</li>
-<li>Email: <b>đang cập nhật</b></li>
-<li>Điện thoại: <b>(212) 555-1234</b></li>
+<li>Địa chỉ: <br/> Số 1, Đường Mẫu, Hà Nội</li>
+<li>Email: <b>lienhe@example.com</b></li>
+<li>Điện thoại: <b>0900 000 000</b></li>
 </ul>
 </div>
 </div>
@@ -1865,7 +1799,6 @@
 <div class="bottom-bar-language">
 <div class="tf-currencies">
 <select class="image-select center style-default type-currencies">
-
 <option data-thumbnail="images/country/vn.svg" selected="">VND</option>
 </select>
 </div>
@@ -1879,8 +1812,6 @@
 </div>
 </div>
 </div>
-
-
 <div class="offcanvas offcanvas-start canvas-filter canvas-categories" id="shopCategories">
 <div class="canvas-wrapper">
 <div class="canvas-header">
@@ -1901,10 +1832,10 @@
 <div class="collapse" id="forChair">
 <ul class="facet-body">
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Giấy in A4 70gsm (ream 500 tờ)" class="avt" src="https://images.unsplash.com/photo-1470790376778-a9fbc86d70e2?w=900&amp;h=900&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Bút bi</span></a>
+<a class="item link" href="cua-hang.html?cat=but"><img alt="Giấy in A4 70gsm (ream 500 tờ)" class="avt" src="https://images.unsplash.com/photo-1470790376778-a9fbc86d70e2?w=900&amp;h=900&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Bút bi</span></a>
 </li>
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Giấy in A4 70gsm (ream 500 tờ)" class="avt" src="https://images.unsplash.com/photo-1470790376778-a9fbc86d70e2?w=900&amp;h=900&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Bút gel</span></a>
+<a class="item link" href="cua-hang.html?cat=but"><img alt="Giấy in A4 70gsm (ream 500 tờ)" class="avt" src="https://images.unsplash.com/photo-1470790376778-a9fbc86d70e2?w=900&amp;h=900&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Bút gel</span></a>
 </li>
 </ul>
 </div>
@@ -1918,10 +1849,10 @@
 <div class="collapse" id="forDesk">
 <ul class="facet-body">
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Bút bi 0.5mm (hộp 20 cây)" class="avt" src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=180&amp;h=180&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Sổ lò xo</span></a>
+<a class="item link" href="cua-hang.html?cat=so"><img alt="Bút bi 0.5mm (hộp 20 cây)" class="avt" src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=180&amp;h=180&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Sổ lò xo</span></a>
 </li>
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Bút bi 0.5mm (hộp 20 cây)" class="avt" src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=180&amp;h=180&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Sổ bìa da</span></a>
+<a class="item link" href="cua-hang.html?cat=so"><img alt="Bút bi 0.5mm (hộp 20 cây)" class="avt" src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=180&amp;h=180&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Sổ bìa da</span></a>
 </li>
 </ul>
 </div>
@@ -1935,10 +1866,10 @@
 <div class="collapse" id="forPhone">
 <ul class="facet-body">
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Sổ lò xo A5 120 trang" class="avt" src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/><span class="title-sub text-caption-1 text-secondary">Giấy A4</span></a>
+<a class="item link" href="cua-hang.html?cat=giay"><img alt="Sổ lò xo A5 120 trang" class="avt" src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/><span class="title-sub text-caption-1 text-secondary">Giấy A4</span></a>
 </li>
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Sổ lò xo A5 120 trang" class="avt" src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/><span class="title-sub text-caption-1 text-secondary">Bìa còng</span></a>
+<a class="item link" href="cua-hang.html?cat=file"><img alt="Sổ lò xo A5 120 trang" class="avt" src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/><span class="title-sub text-caption-1 text-secondary">Bìa còng</span></a>
 </li>
 </ul>
 </div>
@@ -1952,10 +1883,10 @@
 <div class="collapse" id="forLamp">
 <ul class="facet-body">
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Bấm kim số 10" class="avt" src="https://images.unsplash.com/photo-1562966700-49bb28f1c62d?w=500&amp;h=500&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Bấm kim</span></a>
+<a class="item link" href="cua-hang.html?cat=dungcu"><img alt="Bấm kim số 10" class="avt" src="https://images.unsplash.com/photo-1562966700-49bb28f1c62d?w=500&amp;h=500&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Bấm kim</span></a>
 </li>
 <li>
-<a class="item link" href="cua-hang.html"><img alt="Bấm kim số 10" class="avt" src="https://images.unsplash.com/photo-1562966700-49bb28f1c62d?w=500&amp;h=500&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Kéo</span></a>
+<a class="item link" href="cua-hang.html?cat=dungcu"><img alt="Bấm kim số 10" class="avt" src="https://images.unsplash.com/photo-1562966700-49bb28f1c62d?w=500&amp;h=500&amp;fit=crop&amp;q=75&amp;auto=format"/><span class="title-sub text-caption-1 text-secondary">Kéo</span></a>
 </li>
 </ul>
 </div>
@@ -1963,8 +1894,6 @@
 </div>
 </div>
 </div>
-
-
 <div class="modal fade modal-search" id="search">
 <div class="modal-dialog modal-dialog-centered">
 <div class="modal-content">
@@ -1972,7 +1901,7 @@
 <h5>Tìm kiếm</h5>
 <span class="icon-close icon-close-popup" data-bs-dismiss="modal"></span>
 </div>
-<form class="form-search" onsubmit="return false">
+<form action="cua-hang.html" class="form-search" onsubmit="return false">
 <fieldset class="text">
 <input aria-required="true" class="" name="text" placeholder="Tìm sản phẩm..." required="" tabindex="0" type="text" value=""/>
 </fieldset>
@@ -1986,10 +1915,10 @@
 <div>
 <h5 class="mb_16">Tìm nhiều hôm nay</h5>
 <ul class="list-tags">
-<li><a class="radius-60 link" data-soon="" href="#">Giấy A4</a></li>
-<li><a class="radius-60 link" data-soon="" href="#">Bút bi</a></li>
-<li><a class="radius-60 link" data-soon="" href="#">Sổ tay</a></li>
-<li><a class="radius-60 link" data-soon="" href="#">Bìa còng</a></li>
+<li><a class="radius-60 link" href="cua-hang.html?cat=giay">Giấy A4</a></li>
+<li><a class="radius-60 link" href="cua-hang.html?cat=but">Bút bi</a></li>
+<li><a class="radius-60 link" href="cua-hang.html?cat=so">Sổ tay</a></li>
+<li><a class="radius-60 link" href="cua-hang.html?cat=file">Bìa còng</a></li>
 </ul>
 </div>
 <div>
@@ -2002,7 +1931,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1602629978851-125a3b62f3d8?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1602629978851-125a3b62f3d8?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="giay-a4" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2021,7 +1950,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=giay-a4">Giấy in A4 70gsm (ream 500 tờ)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">91.000đ</span>68.000đ</div>
+<div class="price text-body-default">68.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -2042,10 +1971,9 @@
 <img alt="Bút bi 0.5mm (hộp 20 cây)" class="lazyload img-product" data-src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1672611492365-286b9bb1c2db?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1746645524502-6dd8e319c4bc?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1746645524502-6dd8e319c4bc?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-bi" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2064,7 +1992,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=but-bi">Bút bi 0.5mm (hộp 20 cây)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">83.000đ</span>62.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">78.000đ</span>62.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -2085,10 +2013,9 @@
 <img alt="Bút gel mực nhanh khô (hộp 12 cây)" class="lazyload img-product" data-src="https://images.unsplash.com/photo-1601311911926-dbdae16e54c9?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1601311911926-dbdae16e54c9?w=600&amp;h=600&amp;fit=crop&amp;q=75&amp;auto=format"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1782829581845-94a6f74e4e3e?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1782829581845-94a6f74e4e3e?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-20%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="but-gel" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2107,7 +2034,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=but-gel">Bút gel mực nhanh khô (hộp 12 cây)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">112.000đ</span>84.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">105.000đ</span>84.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Cam nhạt</span>
@@ -2129,7 +2056,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1771868421764-a3de7fd9c4c1?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1771868421764-a3de7fd9c4c1?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="highlight" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2174,10 +2101,9 @@
 <img alt="Sổ lò xo A5 120 trang" class="lazyload img-product" data-src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/16472571/pexels-photo-16472571.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1612367980327-7454a7276aa7?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1612367980327-7454a7276aa7?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="so-lo-xo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2196,7 +2122,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=so-lo-xo">Sổ lò xo A5 120 trang</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">29.000đ</span>22.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">28.000đ</span>22.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Cam nhạt</span>
@@ -2218,7 +2144,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1720534195942-d55d1760df95?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1720534195942-d55d1760df95?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="so-bia-da" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2237,7 +2163,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=so-bia-da">Sổ bìa da B5 cao cấp</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">127.000đ</span>95.000đ</div>
+<div class="price text-body-default">95.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -2258,10 +2184,9 @@
 <img alt="Bìa còng A4 gáy 7cm" class="lazyload img-product" data-src="https://images.pexels.com/photos/34293528/pexels-photo-34293528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/34293528/pexels-photo-34293528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1661732017117-ea3165272584?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1661732017117-ea3165272584?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-21%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bia-cong" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2280,7 +2205,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=bia-cong">Bìa còng A4 gáy 7cm</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">51.000đ</span>38.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">48.000đ</span>38.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -2302,7 +2227,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1558864631-b07cf8f2af68?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1558864631-b07cf8f2af68?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="kep-giay" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2348,7 +2273,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1603234408844-15d80c40d580?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1603234408844-15d80c40d580?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bam-kim" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2367,7 +2292,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=bam-kim">Bấm kim số 10</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">39.000đ</span>29.000đ</div>
+<div class="price text-body-default">29.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Xanh nhạt</span>
@@ -2388,10 +2313,9 @@
 <img alt="Kéo văn phòng 18cm" class="lazyload img-product" data-src="https://images.pexels.com/photos/5412228/pexels-photo-5412228.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/5412228/pexels-photo-5412228.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1668853060178-2d53667b7345?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1668853060178-2d53667b7345?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-25%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="keo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2431,10 +2355,9 @@
 <img alt="Băng keo trong 48mm (cuộn lớn)" class="lazyload img-product" data-src="https://images.pexels.com/photos/4498136/pexels-photo-4498136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop" src="https://images.pexels.com/photos/4498136/pexels-photo-4498136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"/>
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1657186593862-10501cfa0389?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1657186593862-10501cfa0389?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
-<div class="on-sale-wrap"><span class="on-sale-item">-25%</span>
-</div>
+<div class="on-sale-wrap"><span class="on-sale-item">-22%</span></div>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="bang-keo" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2453,7 +2376,7 @@
 </div>
 <div class="card-product-info">
 <a class="title link" href="san-pham.html?id=bang-keo">Băng keo trong 48mm (cuộn lớn)</a>
-<div class="price text-body-default"><span class="text-caption-1 old-price">19.000đ</span>14.000đ</div>
+<div class="price text-body-default"><span class="text-caption-1 old-price">18.000đ</span>14.000đ</div>
 <ul class="list-color-product">
 <li class="list-color-item color-swatch active">
 <span class="d-none text-capitalize color-filter">Cam nhạt</span>
@@ -2475,7 +2398,7 @@
 <img alt="image-product" class="lazyload img-hover" data-src="https://images.unsplash.com/photo-1768839721891-6d9d04f9badd?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format" src="https://images.unsplash.com/photo-1768839721891-6d9d04f9badd?w=800&amp;h=800&amp;fit=crop&amp;q=75&amp;auto=format"/>
 </a>
 <div class="list-product-btn">
-<a class="box-icon wishlist btn-icon-action" href="javascript:void(0);">
+<a class="box-icon wishlist btn-icon-action" data-like="may-tinh" href="javascript:void(0);">
 <span class="icon icon-heart"></span>
 <span class="tooltip">Yêu thích</span>
 </a>
@@ -2516,15 +2439,12 @@
 </div>
 </div>
 </div>
-
 <div class="wd-load view-more-button text-center">
 <button class="tf-loading btn-loadmore tf-btn btn-reset"><span class="text text-btn text-btn-uppercase">Xem thêm</span></button>
 </div>
 </div>
 </div>
 </div>
-
-
 <div class="modal fullRight fade modal-shopping-cart" id="shoppingCart">
 <div class="modal-dialog">
 <div class="modal-content">
@@ -2538,11 +2458,11 @@
 </div>
 <div class="content">
 <div class="name">
-<a class="link text-line-clamp-1" href="san-pham.html">Giấy in A4 70gsm</a>
+<a class="link text-line-clamp-1" href="san-pham.html?id=giay-a4">Giấy in A4 70gsm</a>
 </div>
 <div class="cart-item-bot">
 <div class="text-button price">68.000đ</div>
-<a class="link text-button" data-soon="" href="#">Thêm vào giỏ</a>
+<a class="link text-button" data-add="giay-a4" href="#">Thêm vào giỏ</a>
 </div>
 </div>
 </div>
@@ -2552,11 +2472,11 @@
 </div>
 <div class="content">
 <div class="name">
-<a class="link text-line-clamp-1" href="san-pham.html">Bút bi 0.5mm (hộp 20 cây)</a>
+<a class="link text-line-clamp-1" href="san-pham.html?id=but-bi">Bút bi 0.5mm (hộp 20 cây)</a>
 </div>
 <div class="cart-item-bot">
 <div class="text-button price">62.000đ</div>
-<a class="link text-button" data-soon="" href="#">Thêm vào giỏ</a>
+<a class="link text-button" data-add="but-bi" href="#">Thêm vào giỏ</a>
 </div>
 </div>
 </div>
@@ -2566,11 +2486,11 @@
 </div>
 <div class="content">
 <div class="name">
-<a class="link text-line-clamp-1" href="san-pham.html">Bút gel mực nhanh khô (hộp 12 cây)</a>
+<a class="link text-line-clamp-1" href="san-pham.html?id=but-gel">Bút gel mực nhanh khô (hộp 12 cây)</a>
 </div>
 <div class="cart-item-bot">
 <div class="text-button price">84.000đ</div>
-<a class="link text-button" data-soon="" href="#">Thêm vào giỏ</a>
+<a class="link text-button" data-add="but-gel" href="#">Thêm vào giỏ</a>
 </div>
 </div>
 </div>
@@ -2580,11 +2500,11 @@
 </div>
 <div class="content">
 <div class="name">
-<a class="link text-line-clamp-1" href="san-pham.html">Bút dạ quang (bộ nhiều màu)</a>
+<a class="link text-line-clamp-1" href="san-pham.html?id=highlight">Bút dạ quang (bộ nhiều màu)</a>
 </div>
 <div class="cart-item-bot">
 <div class="text-button price">27.000đ</div>
-<a class="link text-button" data-soon="" href="#">Thêm vào giỏ</a>
+<a class="link text-button" data-add="highlight" href="#">Thêm vào giỏ</a>
 </div>
 </div>
 </div>
@@ -2772,7 +2692,7 @@
 <i class="icon-check"></i>
 </div>
 </div>
-<label for="CartDrawer-Form_agree"> Tôi đồng ý với <a class="link" data-soon="" href="#" title="Terms of Service">Điều khoản mua hàng</a>
+<label for="CartDrawer-Form_agree"> Tôi đồng ý với <a class="link" href="mua-si.html#chinh-sach" title="Terms of Service">Điều khoản mua hàng</a>
 </label>
 </div>
 <div class="tf-mini-cart-view-checkout">
@@ -2915,8 +2835,6 @@
 </div>
 </div>
 </div>
-
-
 <div class="modal fade modal-size-guide" id="size-guide">
 <div class="modal-dialog modal-dialog-centered">
 <div class="modal-content widget-tabs style-2">
@@ -2978,8 +2896,6 @@
 </div>
 </div>
 </div>
-
-
 <div class="modal fade modal-compare" id="compare">
 <div class="modal-dialog modal-dialog-centered">
 <div class="modal-content">
@@ -3167,7 +3083,6 @@
 </div>
 </div>
 </div>
-
 <div class="modal fullRight fade modal-quick-view" id="quickView">
 <div class="modal-dialog">
 <div class="modal-content">
@@ -3295,7 +3210,7 @@
 <span class="tooltip text-caption-2">Yêu thích</span>
 </a>
 </div>
-<a class="tf-btn btn-primary w-full" data-soon="" href="#">Mua ngay</a>
+<a class="tf-btn btn-primary w-full" data-buy="" href="thanh-toan.html">Mua ngay</a>
 </div>
 </div>
 </div>
@@ -3303,7 +3218,6 @@
 </div>
 </div>
 </div>
-
 <div class="offcanvas offcanvas-start canvas-filter" id="filterShop">
 <div class="canvas-wrapper">
 <div class="canvas-header">
@@ -3320,11 +3234,11 @@
 <div class="price-val-range" data-max="500" data-min="0" id="price-value-range"></div>
 <div class="box-price-product">
 <div class="box-price-item">
-<span class="title-price">Min price</span>
+<span class="title-price">Từ</span>
 <div class="price-val" data-currency="$" id="price-min-value"></div>
 </div>
 <div class="box-price-item">
-<span class="title-price">Max price</span>
+<span class="title-price">Đến</span>
 <div class="price-val" data-currency="$" id="price-max-value"></div>
 </div>
 </div>
@@ -3375,38 +3289,36 @@
 <div class="box-fieldset-item">
 <fieldset class="fieldset-item">
 <input class="tf-check" id="nike" name="brand" type="checkbox"/>
-<label for="nike">Nike <span class="count-brand">(112)</span></label>
+<label for="nike"><span class="count-brand">(112)</span></label>
 </fieldset>
 <fieldset class="fieldset-item">
 <input class="tf-check" id="LV" name="brand" type="checkbox"/>
-<label for="LV">Louis Vuitton <span class="count-brand">(2)</span></label>
+<label for="LV"><span class="count-brand">(2)</span></label>
 </fieldset>
 <fieldset class="fieldset-item">
 <input class="tf-check" id="hermes" name="brand" type="checkbox"/>
-<label for="hermes">Hermes <span class="count-brand">(42)</span></label>
+<label for="hermes"><span class="count-brand">(42)</span></label>
 </fieldset>
 <fieldset class="fieldset-item">
 <input class="tf-check" id="gucci" name="brand" type="checkbox"/>
-<label for="gucci">Gucci <span class="count-brand">(13)</span></label>
+<label for="gucci"><span class="count-brand">(13)</span></label>
 </fieldset>
 <fieldset class="fieldset-item">
 <input class="tf-check" id="zalando" name="brand" type="checkbox"/>
-<label for="zalando">Zalando <span class="count-brand">(54)</span></label>
+<label for="zalando"><span class="count-brand">(54)</span></label>
 </fieldset>
 <fieldset class="fieldset-item">
 <input class="tf-check" id="adidas" name="brand" type="checkbox"/>
-<label for="adidas">Adidas <span class="count-brand">(93)</span></label>
+<label for="adidas"><span class="count-brand">(93)</span></label>
 </fieldset>
 </div>
 </div>
 </div>
 <div class="canvas-bottom">
-<button class="tf-btn btn-border btn-reset" id="reset-filter">Clear All Filters</button>
+<button class="tf-btn btn-border btn-reset" id="reset-filter">Xóa bộ lọc</button>
 </div>
 </div>
 </div>
-
-
 <script src="js/bootstrap.min.js" type="text/javascript"></script>
 <script src="js/jquery.min.js" type="text/javascript"></script>
 <script src="js/swiper-bundle.min.js" type="text/javascript"></script>
@@ -3421,5 +3333,5 @@
 <script src="js/parallax.min.js" type="text/javascript"></script>
 <script src="js/simpleParallaxVanilla.umd.js" type="text/javascript"></script>
 <script src="js/main.js" type="text/javascript"></script>
-<script src="jupa/data.js"></script><script src="jupa/same.js"></script><script src="jupa/pages.js"></script></body>
+<script src="jupa/data.js?v=2"></script><script src="jupa/same.js?v=2"></script><script src="jupa/pages.js?v=2"></script><script src="jupa/demo.js?v=2"></script><a aria-label="Xem mẫu khác" class="j-back" href="../index.html">‹ Mẫu khác</a></body>
 </html>
