@@ -8,7 +8,7 @@
 *{box-sizing:border-box}body{margin:0;font:400 17px/1.6 J,system-ui,sans-serif;color:#1c1c1c;background:#fff}
 header,main,footer{max-width:1240px;margin:auto;padding:0 20px}header{padding-top:52px;padding-bottom:30px}
 h1{font-size:clamp(30px,5vw,46px);line-height:1.18;margin:0 0 12px;font-weight:600;letter-spacing:-.01em;max-width:18em}header p{margin:0;max-width:36em;color:#555}
-main{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+main{display:grid;grid-template-columns:repeat(2,1fr);gap:44px 32px}
 @media(max-width:860px){main{grid-template-columns:1fr;gap:44px}header{padding-top:34px}}
 .v{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;border:1px solid #ddd;border-radius:10px;background:#f2f2f2}
 .v iframe{position:absolute;left:0;top:0;width:1366px;height:1025px;border:0;transform-origin:0 0;pointer-events:none}
@@ -19,11 +19,12 @@ nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px}nav a{color:#1c1c1c
 a:focus-visible{outline:3px solid #1c1c1c;outline-offset:3px}
 footer{margin-top:52px;padding-top:22px;padding-bottom:60px;color:#555;font-size:16px}footer p{max-width:44em;margin:0;border-top:1px solid #ddd;padding-top:22px}
 </style></head><body>
-<header><h1>Ba mẫu giao diện cho văn phòng phẩm JUPA</h1><p>Cùng một danh mục hàng, ba cách trình bày. Mở từng mẫu, thử thêm hàng vào giỏ rồi chọn mẫu bạn thích.</p></header>
+<header><h1>Bốn mẫu giao diện cho văn phòng phẩm JUPA</h1><p>Một cửa hàng, bốn cách trình bày. Mở từng mẫu, thử thêm hàng vào giỏ rồi chọn mẫu bạn thích.</p></header>
 <main>
 <article style="--c:#181818"><a class="v" href="1-jupa-gearo/index.html" aria-label="Xem mẫu 1"><iframe src="1-jupa-gearo/index.html" title="Xem trước mẫu 1" tabindex="-1" loading="lazy"></iframe></a><h2>Mẫu 1: gọn, sang</h2><p>Nền trắng, chữ thanh, ảnh sản phẩm lớn.</p><a class="go" href="1-jupa-gearo/index.html">Xem mẫu 1</a><nav><a href="1-jupa-gearo/cua-hang.html">Sản phẩm</a><a href="1-jupa-gearo/san-pham.html?id=but-bi">Chi tiết</a><a href="1-jupa-gearo/gio-hang.html">Giỏ hàng</a><a href="1-jupa-gearo/mua-si.html">Mua sỉ</a></nav></article>
 <article style="--c:#c9402f"><a class="v" href="2-jupa-boimela/index.html" aria-label="Xem mẫu 2"><iframe src="2-jupa-boimela/index.html" title="Xem trước mẫu 2" tabindex="-1" loading="lazy"></iframe></a><h2>Mẫu 2: tông san hô</h2><p>Màu ấm, nút to, nhiều khu giới thiệu hàng.</p><a class="go" href="2-jupa-boimela/index.html">Xem mẫu 2</a><nav><a href="2-jupa-boimela/cua-hang.html">Sản phẩm</a><a href="2-jupa-boimela/san-pham.html?id=but-bi">Chi tiết</a><a href="2-jupa-boimela/gio-hang.html">Giỏ hàng</a><a href="2-jupa-boimela/mua-si.html">Mua sỉ</a></nav></article>
 <article style="--c:#036280"><a class="v" href="3-jupa-bookle/index.html" aria-label="Xem mẫu 3"><iframe src="3-jupa-bookle/index.html" title="Xem trước mẫu 3" tabindex="-1" loading="lazy"></iframe></a><h2>Mẫu 3: tông xanh</h2><p>Xanh đậm, có thanh liên hệ trên đầu trang.</p><a class="go" href="3-jupa-bookle/index.html">Xem mẫu 3</a><nav><a href="3-jupa-bookle/cua-hang.html">Sản phẩm</a><a href="3-jupa-bookle/san-pham.html?id=but-bi">Chi tiết</a><a href="3-jupa-bookle/gio-hang.html">Giỏ hàng</a><a href="3-jupa-bookle/mua-si.html">Mua sỉ</a></nav></article>
+<article style="--c:#0f4fa8"><a class="v" href="4-jupa-viet/index.html" aria-label="Xem mẫu 4"><iframe src="4-jupa-viet/index.html" title="Xem trước mẫu 4" tabindex="-1" loading="lazy"></iframe></a><h2>Mẫu 4: kiểu shop Việt Nam</h2><p>Danh mục bên trái, hàng xếp dày, giá đỏ, có nút gọi và Zalo.</p><a class="go" href="4-jupa-viet/index.html">Xem mẫu 4</a><nav><a href="4-jupa-viet/cua-hang.html">Sản phẩm</a><a href="4-jupa-viet/san-pham.html?id=but-bi">Chi tiết</a><a href="4-jupa-viet/gio-hang.html">Giỏ hàng</a><a href="4-jupa-viet/mua-si.html">Mua sỉ</a></nav></article>
 </main>
 <footer><p>Tên hàng, giá, hình ảnh, địa chỉ và chính sách sỉ là nội dung minh họa. Đơn hàng và thông tin liên hệ nhập thử không được gửi đi đâu.</p></footer>
 <script>const fit=()=>document.querySelectorAll('.v').forEach(v=>v.firstChild.style.transform='scale('+v.clientWidth/1366+')');fit();addEventListener('resize',fit)</script>
