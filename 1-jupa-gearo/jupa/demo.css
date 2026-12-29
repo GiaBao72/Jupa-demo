@@ -72,5 +72,5 @@ body:has(.header-1,.book-thumb,.breadcrumb-wrapper) :is(h1,h2,h3,h4,h5,h6,a,p,li
 .book-catagories-items .book-box,.preload-wrapper :is(h1,h2,h3,h4,h5,h6){text-transform:none!important}
 .shop-details-image .tab-pane{padding:0}.shop-details-image .shop-details-thumb{padding:0!important}.shop-details-image img.j-main{width:100%!important;height:auto!important;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
 .btn-main-product,.preload-wrapper .tf-btn{text-transform:none!important}
-.shop-details-image .nav-link{overflow:hidden;padding:0!important}.shop-details-image .nav-link img{width:100%!important;height:100%!important;aspect-ratio:1;object-fit:cover}
+.shop-details-image .nav .nav-item .nav-link{overflow:hidden;padding:0!important;width:88px;height:88px}.shop-details-image .nav-link img{width:100%!important;height:100%!important;aspect-ratio:1;object-fit:cover}
 @media(max-width:991px){.hero-1 .girl-img{margin-top:28px}}
