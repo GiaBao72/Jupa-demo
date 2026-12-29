@@ -53,3 +53,19 @@
 .shop-content .shop-button .theme-btn,.shop-box-items>.shop-button .theme-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding-left:8px;padding-right:8px}.shop-box-items .shop-button .theme-btn i{margin:0!important}
 @media(min-width:1200px) and (max-width:1399px){#j-grid .price-list{flex-direction:column;align-items:flex-start!important;gap:2px}}
 .header-1.sticky-header,.sticky-header{z-index:899}
+/* ---- Chỉnh cho sang hơn, trên nền mã gốc của mẫu ---- */
+.tf-slideshow .img-style{position:relative}.tf-slideshow .img-style::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.62) 100%);pointer-events:none}
+.tf-slideshow .box-content{z-index:2}
+.lookbook-item.position1{left:61%!important;top:48%!important;right:auto!important;bottom:auto!important}.lookbook-item.position2{left:14%!important;top:52%!important;right:auto!important;bottom:auto!important}
+.j-none{display:none!important}
+.hero-1 .book-shape img,.hero-1 .book-shape-2 img{border:6px solid #fff;border-radius:14px;box-shadow:0 18px 40px rgba(15,18,50,.28)}
+/* ảnh chụp phủ kín khung (mẫu gốc dùng bìa sách cắt nền) */
+.shop-box-items .book-thumb{padding:0}.shop-box-items .book-thumb>a{display:block;height:100%}
+.shop-box-items .book-thumb img.j-cover{width:100%!important;height:100%!important;object-fit:cover;border-radius:0}
+.shop-box-items:hover .book-thumb img.j-cover{transform:scale(1.05)}
+.shop-box-items .book-thumb .post-box{left:14px;top:14px}.shop-box-items .book-thumb .shop-icon{top:14px;right:14px}.shop-box-items .book-thumb .shop-icon li{background:#fff}
+.top-ratting-box-items .book-thumb{padding:0!important;overflow:hidden}.top-ratting-box-items .book-thumb a{display:block;height:100%}.top-ratting-box-items .book-thumb img.j-cover{width:100%!important;height:100%!important;min-height:150px;object-fit:cover;border-radius:0}
+.shop-list-items .shop-list-thumb img.j-cover{object-fit:cover}
+/* chữ tiếng Việt chỉ hoa đầu câu */
+body:has(.header-1,.book-thumb,.breadcrumb-wrapper) :is(h1,h2,h3,h4,h5,h6,a,p,li,span,button,label,th,td,input,.theme-btn){text-transform:none!important}
+.header-1~* .hero-content h6,.hero-1 .hero-items .hero-content h6{font-family:inherit!important;font-weight:600;font-size:20px;letter-spacing:0;margin-bottom:12px}
