@@ -35,7 +35,7 @@ if(page==='san-pham'){
   setTimeout(()=>$('.tf-product-info-list input.quantity-product')?.dispatchEvent(new Event('input')),80)}));
 }
 if(page==='san-pham'){
- const p=P(q.get('id'))||PRODUCTS[0],info=$('#wrapper .tf-product-info-list');document.title=p.name+' - JUPA';
+ const p=P(q.get('id'))||PRODUCTS[0],info=$('#wrapper .tf-product-info-list');document.title=p.name+' - JUPA';{const w=document.createTreeWalker(info,NodeFilter.SHOW_TEXT);let x;while(x=w.nextNode())if(x.data.includes('4321234'))x.data=x.data.replace('4321234','JP-'+p.id.toUpperCase())}$$('.tf-breadcrumb-list a').filter(x=>/cua-hang/.test(x.getAttribute('href'))||x.textContent.trim()==='Bút').forEach(x=>{x.textContent=CATS[p.cat];x.href='cua-hang.html?cat='+p.cat});
  $$('.tf-product-media-wrap img').forEach(i=>{i.src=p.img;i.dataset.src=p.img;i.dataset.zoom=p.img;i.alt=p.name;const a=i.closest('a');if(a&&a.href)a.href=p.img});
  all('.tf-product-info-name .name',p.name);all('.tf-breadcrumb-list span:last-child,.tf-breadcrumb .text-caption-1:last-child',p.name);
  $$('a[data-add],.btn-add-to-cart,.btn-style-3',info).forEach(a=>a.dataset.add=p.id);
